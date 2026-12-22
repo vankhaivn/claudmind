@@ -53,7 +53,7 @@ git diff --check
 npx prettier@3 --check "**/*.md"
 ```
 
-When a change touches `SETUP.md` or `engine.md`, also run the changed flow on your own machine and open a new session in each runtime it affects. Report the result under **Validation**.
+When a change touches `SETUP.md`, `engine.md` or `REVIEW.md`, also run the changed flow on your own machine and open a new session in each runtime it affects. Report the result under **Validation**.
 
 ## Writing Rules
 

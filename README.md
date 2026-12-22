@@ -2,7 +2,7 @@
 
 Your coding agents remember you, in every project, in both Claude Code and Codex.
 
-claudmind is a small personal layer: three Markdown files in `~/.claudmind/` and a few lines in your global instruction files. It has no runtime, service, database, command, or background process.
+claudmind is a small personal layer: a few Markdown files in `~/.claudmind/` and a few lines in your global instruction files. It has no runtime, service, database, command, or background process.
 
 [Tiếng Việt](README_VI.md)
 
@@ -26,6 +26,7 @@ you correct the agent
 | File                      | Holds                                                                                   | Size limit                 |
 | ------------------------- | --------------------------------------------------------------------------------------- | -------------------------- |
 | `~/.claudmind/engine.md`  | The rules agents follow to use and update your profile                                  | —                          |
+| `~/.claudmind/REVIEW.md`  | How to review the profile; read only when you ask for a review                          | —                          |
 | `~/.claudmind/OWNER.md`   | Who you are, how you decide, how you communicate, standing approvals, mistakes to avoid | 60 lines, 7,000 characters |
 | `~/.claudmind/MACHINE.md` | Shell behavior, pinned tool versions, credential layout without values                  | 40 lines, 2,500 characters |
 
@@ -48,7 +49,7 @@ Tell your Claude Code or Codex agent:
 
 The agent inspects your setup, shows a plan with every file it will touch, and waits for your approval. It backs up each file before changing it. `~/.claudmind/` becomes a local Git repository, so every profile change is a commit you can inspect or revert; adding a remote is your choice, and agents push only when you ask. It can also draft your first profile from the memory your runtimes have already collected, and it writes only the entries you approve.
 
-Use the same sentence with "upgrade", "review my profile", or "uninstall" for the other modes. An upgrade refreshes `engine.md` and the marked blocks; your profile is never overwritten.
+Use the same sentence with "upgrade", "review my profile", or "uninstall" for the other modes. An upgrade refreshes `engine.md`, `REVIEW.md` and the marked blocks; your profile is never overwritten.
 
 ## Principles
 

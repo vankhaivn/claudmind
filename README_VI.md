@@ -2,7 +2,7 @@
 
 Agent lập trình của bạn nhớ bạn, ở mọi dự án, trong cả Claude Code lẫn Codex.
 
-claudmind là một lớp cá nhân nhỏ: ba file Markdown trong `~/.claudmind/` và vài dòng trong các file chỉ dẫn global. Nó không có runtime, dịch vụ, cơ sở dữ liệu, lệnh hay tiến trình chạy nền nào.
+claudmind là một lớp cá nhân nhỏ: vài file Markdown trong `~/.claudmind/` và vài dòng trong các file chỉ dẫn global. Nó không có runtime, dịch vụ, cơ sở dữ liệu, lệnh hay tiến trình chạy nền nào.
 
 [English](README.md)
 
@@ -26,6 +26,7 @@ bạn sửa agent
 | File                      | Chứa                                                                                            | Giới hạn             |
 | ------------------------- | ----------------------------------------------------------------------------------------------- | -------------------- |
 | `~/.claudmind/engine.md`  | Quy tắc agent dùng để đọc và cập nhật hồ sơ                                                     | —                    |
+| `~/.claudmind/REVIEW.md`  | Cách rà lại hồ sơ; chỉ đọc khi bạn yêu cầu rà                                                   | —                    |
 | `~/.claudmind/OWNER.md`   | Bạn là ai, bạn quyết định thế nào, cách giao tiếp, các phê duyệt lâu dài, những lỗi cần tránh   | 60 dòng, 7.000 ký tự |
 | `~/.claudmind/MACHINE.md` | Hành vi của shell, phiên bản công cụ cần giữ cố định, cách bố trí credential (không có giá trị) | 40 dòng, 2.500 ký tự |
 
@@ -48,7 +49,7 @@ Nói với agent Claude Code hoặc Codex của bạn:
 
 Agent sẽ xem cấu hình hiện tại, đưa ra kế hoạch liệt kê mọi file sẽ chạm tới, rồi chờ bạn duyệt. Nó sao lưu từng file trước khi sửa. `~/.claudmind/` trở thành một Git repository cục bộ, nên mỗi lần hồ sơ thay đổi là một commit bạn có thể xem lại hoặc hoàn tác; thêm remote hay không là lựa chọn của bạn, và agent chỉ push khi bạn yêu cầu. Agent cũng có thể soạn sẵn hồ sơ đầu tiên từ memory mà các runtime đã thu thập, và chỉ ghi những mục bạn duyệt.
 
-Dùng cùng câu đó với "upgrade", "review my profile" hoặc "uninstall" cho các chế độ khác. Khi nâng cấp, `engine.md` và các khối đánh dấu được làm mới; hồ sơ của bạn không bao giờ bị ghi đè.
+Dùng cùng câu đó với "upgrade", "review my profile" hoặc "uninstall" cho các chế độ khác. Khi nâng cấp, `engine.md`, `REVIEW.md` và các khối đánh dấu được làm mới; hồ sơ của bạn không bao giờ bị ghi đè.
 
 ## Nguyên tắc
 
